@@ -1,0 +1,2 @@
+## BUATKAN SAYA MATERI MENGENAI KODULAR https://www.kodular.io/
+# Penjelasan di buat se rapi dan se terstruktur munkin di mulai dari perkenalan apa itu kodular, semua fitur yang ada, cara penggunaan fitur, hingga pembuatan aplikasi dari nol hingga jadi (bisa di install) menggunakan seluruh fitur yang ada. 

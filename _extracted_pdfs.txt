@@ -1,0 +1,894 @@
+
+--- Pert 4 INFORMED SEARCH (Heuristic Search).pdf ---
+INFORMED SEARCH
+(Heuristic Search)
+KECERDASAN TIRUAN
+BFS
+Blind Search
+DFS
+UCS
+Searching
+Hill Climbing
+Heuristic Search Greedy Best First
+Search
+A*(A star)
+Algoritma Pencarian (Search)
+Search Methods
+Uninformed Search → Sangat Berat!
+Metode ini menghasilkan solusi tetapi dibutuhkan proses melalui banyak nodes sebelum jalur
+yang diharapkan ditemukan
+Informed Search
+Heuristic Search
+BEST FIRST SEARCH
+❖ Heuristic search seringkali diidentikkan dengan Best First Search
+❖ Disebut Best First Search, karena teknik ini akan memilih node (state) terbaik untuk
+langkah berikutnya
+❖ Node terbaik akan dipilih berdasarkan fungsi f(n)
+Metode Best First Search
+Greedy Best First Search
+(cid:0)
+A* Search
+(cid:0)
+Note:
+Kedua teknik tersebut pada dasarnya sama, yang membedakan hanya
+fungsi f(n) untuk mendapatkan node terbaiknya saja
+Pencarian greedy
+best-first mencoba
+untuk
+mengembangkan node
+yang paling dekat
+dengan tujuan, dengan
+alasan bahwa ini
+kemungkinan akan
+menghasilkan solusi
+dengan cepat. Dengan
+demikian, metode ini
+mengevaluasi node
+hanya dengan
+menggunakan fungsi
+heuristik
+Contoh Kasus
+B C E I
+D F H
+A J
+G
+G
+F
+H
+J
+Bentuk pencarian best-first yang paling dikenal disebut pencarian A* (diucapkan 'A-star search'). Ini
+mengevaluasi node dengan menggabungkan g(n), biaya untuk mencapai node tersebut, dan h(n), biaya
+untuk mencapai tujuan dari node tersebut:
+g(G) = 4
+g(B) = 3
+f(G) = 6
+f(B) = 12
+g(F) = 6
+g(H) = 8 f(F) = 10
+f(H) = 10
+g(E) = 7
+g(F) = 9 g(J) = 10 f(E) = 12
+f(F) = 12 f(J) = 10
+Tugas
+(cid:0) Carikan contoh metode lain yang masih masuk kategori dari informed search / heuristic
+search
+(cid:0) Buatkan file .ppt dari materi tersebut dilengkapi rekaman penjelasannya.
+(cid:0) Kumpulkan dengan cara upload pada topik tugas google classroom pada Tugas 090426
+Terimakasih
+
+--- P10 ArsitekturSistemPakarManuscript_Ed2021-Bab1_OSF-Publish.pdf ---
+Judul Buku : ARSITEKTUR SISTEM PAKAR: PENGENALAN SISTEM PAKAR
+Penulis : ISMAIL YUSUF PANESSAI
+ISBN : 978-602-71773-6-9
+Penyunting : Tim Penyunting Penerbit PT. Lamintang
+Penerbit : PT. LAMINTANG
+Redaksi : Gedung LAMINTANG EDUCATION & TRAINING (LET) Centre.
+Ruko Buana Impian Blok B1 No. 28, Kota Batam 29452, KEPRI,
+Indonesia.
+Telp/Fax : (0778) 3583 241
+Email : LAMINTANG@gmail.com
+Cetakan ke-1 : November 2016
+Cetakan ke-2 : Oktober 2018
+Cetakan ke-3 : Maret 2021
+@Hak cipta dilindungi undang-undang.
+Dilarang memperbanyak karya tulis ini dalam bentuk dan dengan cara apapun tanpa izin
+tertulis dari penerbit PT. LAMINTANG.
+Penerbit PT. Lamintang tidak bertanggung jawab atas isi buku. Segala saran untuk perbaikan
+isi buku mohon dikirim ke:
+ ismailyusuf.panessai@yahoo.com
+https://ismailyusuf.com
+ doi: https://doi.org/10.31219/osf.io/8nhwx
+Penulisan Daftar Pustaka:
+APA
+Panessai, I. Y. (2021, Maret). Arsitektur Sistem Pakar: Pengenalan Sistem Pakar. Batam:
+Lamintang. https://doi.org/10.31219/osf.io/8nhwx
+MLA
+Panessai, Ismail Yusuf. “Arsitektur Sistem Pakar: Pengenalan Sistem Pakar. Batam:
+Lamintang.” Batam: Lamintang. 2021. https://doi.org/10.31219/osf.io/8nhwx
+Chicago
+Panessai, Ismail Yusuf. 2021. “Arsitektur Sistem Pakar: Pengenalan Sistem Pakar. Batam:
+Lamintang.” Batam: Lamintang. 2021. https://doi.org/10.31219/osf.io/8nhwx
+IEEE
+Y. Panessai, Arsitektur Sistem Pakar: Pengenalan Sistem Pakar. Batam: Lamintang, 2021.
+https://doi.org/10.31219/osf.io/8nhwx
+ii
+DAFTAR ISI
+KATA PENGANTAR iii
+DAFTAR ISI iv
+BAB 1 PENGENALAN SISTEM PAKAR 1
+1.1 Sejarah Sistem Pakar 1
+1.2 Karakteristik Sistem Pakar 3
+1.3 Perbandingan Sistem Pakar dan Seorang Pakar 7
+1.4 Perbandingan Sistem Pakar dan Sistem Konvensional 8
+1.5 Pemanfaatan Sistem Pakar 12
+DAFTAR PUSTAKA 90
+PENULIS 91
+DAFTAR PUSTAKA
+Durkin, J. (1994). Expert Systems Design and Development. New Jersey:
+Prentice Hall International Inc.
+Lin, B. (2021). Expert Systems with Applications. Science Direct, Volume 163.
+Negnevitsky, M. (2002). Artificial Intelligence. England: Pearson Addision
+Wesley.
+Rolston, D. (1988). Artificial Intelligence and Expert Systems Development.
+USA: McGraw-Hill Inc.
+Turban, E. (1995). Decision Support Systems and Expert System. New Jersey:
+Prentice Hall Inc.
+Turban, E. and Aronson, J. (2001). Decision Support Systems and Intelligent.
+New Jersey: Prentice Hall Inc.
+Turban, E., Aronson, J., Liang, T., and Sharda, R. (2007). Decision Support and
+Business Intelligence System. New Jersey: Prentice Hall Inc.
+Xu
+... [total 4080 chars]
+--- 5. Hill Chiper - Presentasi.pdf ---
+Proyek Perangkat Lunak (IF18)
+Pertemuan 5 - Hill Cipher
+Oleh : Aang Samsudin, S.Kom., M.Kom
+Hill Cipher
+Salah satu algoritma kriptografi KUNCI SIMETRIS
+Algoritma Hill Cipher adalah metode enkripsi yang menggunakan matriks untuk
+mengamankan data
+⟶
+Matrik berukuran m x m enkripsi & dekripsi
+Dasar teorinya (perkalian matriks dan invers matriks)
+Operasi matematika kompleks sehingga membuat data sulit dipecahkan oleh pihak yang
+tidak berwenang
+Hill Cipher
+Hill Cipher diusulkan oleh Lester S Hill pada tahun 1929
+Tujuannya untuk menciptakan penyandian yang tidak bisa dipecahkan oleh analisis
+frekuensi
+Operasi modulo 26 juga dimanfaatkan matriks hill cipher untuk membentuk
+ciphertext maupun mengembalikan ke plainttext
+Modulo 26
+Hill Cipher
+Syarat matriks m x m untuk proses enkripsi :
+1. Matriks kunci harus inverteible (dapat di-inverse) sehingga memenuhi
+persamaan matriks :
+I (matriks identitas)
+2. Nilai deretminan dari matriks kunci tersebut harus bilangan coprima
+(relative prime) terhadap 26
+Hill Cipher
+Persamaan untuk proses deskripsi dan enkripsi menggunakan algoritma hill
+cipher :
+1. Enkripsi
+C= E(K,C) = KP Mod 26
+2. Dekripsi
+P=D(K,P) =
+Hill Cipher
+Contoh Enkripsi
+Plainteks “NURUL SITI R“ akan dienkripsi
+menggunakan matriks :
+Susun plainteks menjadi matriks berukuran
+2x1
+karena ukuran matriks 2 x 2 maka nilai m = 2
+Hill Cipher
+Jika matriks kunci tidak memiliki pasangan matriks maka “sisipkan huruf x”
+sebagai pelengkap
+lakukan perkalian antar matriks kunci dengan matriks plaintext
+Hill Cipher
+Lakukan operasi modulo 26 pada hasil perkalian matriks
+konversikan menjadi karakter ciphertex baru menggunakan tabel alfabet.
+Hasil Enkripsi = “IVYHUJLDFX”
+Hill Cipher
+Contoh Dekripsi “IVYHUJLDFX”
+Invertkan matriks kunci
+Tentukan nilai determinan dari matriks kunci
+Matriks kunci =
+Determinan =
+Operasikan nilai modulo 26 pada hasil determinan, sehingga :
+3 mod 26 = 3
+Hill Cipher
+Cari dari matriks
+kunci dengan
+modulo 26
+Hill Cipher
+Lakukan perkalian
+matriks cipher
+dengan kunci
+Konversikan dengan
+tabel alfabet
+Terima Kasih
+TUGAS
+1. Lakukan enkripsi dan deskripsi dari plainteks (Nama Depan dan Belakang
+Mahasiswa) contoh : aang samsudin
+Kunci matriks =
+2. Lakukan dekripsi dari hasil enkripsi tersebut
+
+--- 7. Transposisi Ganda dan Myszkowski.pdf ---
+TRANSPOSISI GANDA
+&
+TRANSPOSISI Myszkowski
+TRANSPOSISI GANDA
+�
+Penyandian transposisi ganda adalah metode penyandian transposisi
+kolom yang dilakukan dua kali
+� Tujuan penyandian dua kali proses ini dilakukan untuk mempersulit
+upaya pemecahan teks sandi transposisi kolom yang biasanya dapat
+dengan mudah dilakukan dengan metode pemecahan tertentu.
+�
+Proses penyandian yang kedua ini bisa menggunakan kunci yang sama
+atau dua kunci yang berbeda.
+TRANSPOSISI GANDA
+�
+Contoh Kasus :
+Plainteks : SEKOLAH TINGGI TEXMACO
+Kunci #1 : SUBANG
+Cipherteks #1 : ONXKIEAGALGMSHICETTO
+Sekaligus sebagai Plainteks #2
+Kunci #2 : JABAR
+Cipherteks #2 : NAMEKAHTXGSTOEGCILIO
+TRANSPOSISI Myszkowski
+�
+Pada tahun 1902 Emile Victor Theodore Myszkowski memperkenalkan
+variasi dari metode penyandian transposisi kolom yang dibedakan dalam
+pendefinisian dan permutasian pada kata kuncinya.
+�
+Seperti yang sudah kita pahami bersama, dalam proses penyandian
+transposisi kolom misalnya menggunakan kata kunci J A B A R akan
+didefisinikan menjadi 4 1 3 2 5
+�
+Maka jika menggunakan metode Myszkowski kata kunci JABAR
+bukan 4 1 3 2 5 melainkan menjadi 3 1 2 1 4
+Contoh lain misalkan kata kunci : M A R I M A S
+akan didefisinikan menjadi : 3 1 4 2 3 1 5
+TRANSPOSISI Myszkowski
+�
+Contoh Kasus :
+Plainteks : SEKOLAH TINGGI TEXMACO
+Kunci : J A B A R
+Kunci : 3 1 2 1 4
+Cipherteks : EOHIGTMCKTIASAGXLNEO
+
+--- 8. Super Enkripsi.pdf ---
+1. SUPER ENKRIPSI
+2. ALGORITMA SEMPURNA
+3. ONE TIME PAD
+�
+Super enkripsi merupakan konsep
+yang menggunakan kombinasi dari
+dua atau lebih teknik substitusi dan
+permutasi kode untuk mendapatkan
+suatu algoritma yang lebih handal.
+�
+Langkah enkripsi super sbb :
+- Lakukan enkripsi pesan dengan
+teknik substitusi ;
+- Hasil enkripsi (teks kode) dilaku
+kan enkripsi lagi dengan teknik
+transposisi (permutasi).
+CONTOH KASUS :
+Plainteks : STT SUBANG
+Proses Enkripsi #1 :
+(Misalkan teknik yang kita pilih
+menggunakan teknik substitusi algoritma
+caesar cipher dengan kunci 3
+Maka akan menghasilkan Cipherteks :
+V W W V X E D Q J
+CONTOH KASUS :
+Plainteks : STT SUBANG
+Proses Enkripsi #2 :
+(Misalkan teknik yang kita pilih
+menggunakan teknik transposisi kolom
+dengan kunci SUBANG
+Maka kita bisa membuat tabel imajiner sbb
+5 6 2 1 4 3
+Maka akan menghasilkan Cipherteks :
+V W W V X E D Q J
+Penggunaan sebuah kunci yang sama
+pada beberapa proses enkripsi menjadi
+sangat mudah dipecahkan ;
+Penggunaan kunci yang acak pada
+setiap enkripsi dapat mengurangi
+kemungkinan pemecahan sandi
+Sandi yang tidak dapat diterka ataupun
+dipecahkan adalah konsep dari algoritma
+sempurna
+�
+Joseph Mauborgne mengusulkan
+sebuah peningkatan dari teknik Vernam
+Cipher yang menghasilkan sebuah
+sistem keamanan yang sempurna
+(Stalling, 2011).
+�
+Joseph Mauborgne mengusulkan
+menggunakan kunci acak (pad) yang
+mempunyai panjang sesuai panjang
+plaintext.
+�
+Kunci hanya digunakan untuk enkripsi
+dan dekripsi sebuah pesan saja dan
+selanjutnya kunci dibuang
+�
+Stalling, (2014) :
+Teknik ini dikenal dengan nama One
+Time Pad, dan merupakan teknik yang
+tidak dapat dipecahkan.
+Teknik ini menghasilkan sandi acak
+yang tidak memiliki hubungan statistik
+dengan plainteks.
+Sandi yang dihasilkan tidak mengan-
+dung informasi apapun tentang
+plainteks (yang sering disebut dengan
+perfect secrecy.
+Oleh karenanya tidak ada suatu cara
+yang dapat memecahkan sandi.
+Penyandian OTP ini diperoleh dengan
+cara menjumlahkan teks dan kunci ;
+Sedangkan untuk mendapatkan kembali
+teks aslinya, dilakukan pengurangan
+teks sandi dengan kunci sebagai
+kebalikan dari proses menyandi ;
+Untuk memudahkan dalam
+operasionalnya huruf-huruf diterjemah-
+kan dahulu kedalam angka 0 sampai 25
+dengan A=0 ; B= 1 dst sd Z=25 ;
+Dalam perhitungan aljabarnya berupa
+bilangan modulus 26 ;
+Metode penyandian OTP ini kekuatan-
+nya bertumpu pada tingkat keacaan
+kuncinya, sehingga kunci yang diguna-
+kan untuk proses penyandian tersebut
+harus terlindungi.
+
+--- 10. Data Encryption Standard dan penerapannya.pdf ---
+BLOK CHIPER
+DES
+(DATA ENCRYPTION STANDARD)
+�
+KONSEP DASAR DES
+�
+ALGORITMA DES
+�
+LANGKAH-LANGKAH ENKRIPSI DES
+Dikembangkan di IBM pada tahun 1972
+Berdasarkan pada algoritma Lucifier yang dibuat
+oleh Hosrt Feistel
+Ditinjau oleh Nation Bureau Of Standart(NBS)
+setelah penilain kekuatannya oleh National Security
+Agency (NSA) Amerika Serikat
+DES merupakan blok cipher yang menggunakan
+kunci simetri yang dapat mengenkripsi pesan
+sebanyak 64 bit. Kunci simetri berarti hanya satu
+kunci yang digunakan dalam proses enkripsi maupun
+dekripsi.
+CONTOH
+PENERAPAN PROSES ENKRIPSI :
+PLAINTEKS : STSUBANG
+KEY : THEBESTT
+LANGKAH 1:
+"Plainteks/Pesan STSUBANG diubah/dikonversi
+menjadi bentuk biner berdasarkan tabel ASCII"
+Sehingga hasil konversinya sbb :
+S = 01010011
+T = 01010100
+S = 01010011
+128 64 32 16 8 4 2 1 = U (85)
+U = 01010101
+0 1 0 1 0 1 0 1
+B = 01000010
+A = 01000001
+128 64 32 16 8 4 2 1 = N (78)
+N = 01001110
+0 1 0 0 1 1 1 0
+G = 01000111
+Kemudian susun binary (bit) di atas menjadi satu
+baris biner sbb :
+0101001101010100010100110101010101000010
+010000010100111001000111
+CONTOH
+PENERAPAN PROSES ENKRIPSI :
+PLAINTEKS : STSUBANG
+KEY : THEBESTT
+LANGKAH 3:
+"Permutasikan langkah 2 (langkah sebelumnya)
+dengan menggunakan tabel IP-1 berikut : "
+sehingga dari proses permutasi menggunakan tabel
+IP-1 di atas akan menghasilkan baris biner baru sbb:
+1111111100001111110010101010110100000000
+000000000100000011010101
+CONTOH
+PENERAPAN PROSES ENKRIPSI :
+PLAINTEKS : STSUBANG
+KEY : THEBESTT
+LANGKAH 4:
+"Selanjutnya baris biner baru tersebut dibagi menjadi
+2 bagian yaitu L0(left) dan R0(right), masing-masing
+sepanjang 32 bit "
+L0 = 11111111000011111100101010101101
+R0 = 00000000000000000100000011010101
+LANGKAH 5:
+"Selanjutnya gunakan persamaan Jaringan Feistel
+berikut ini untuk memproses L0(left) dan R0(right)
+sebanyak 16 kali / 16 putaran "
+CONTOH
+PENERAPAN PROSES ENKRIPSI :
+PLAINTEKS : STSUBANG
+KEY : THEBESTT
+LANGKAH 6:
+"Untuk menghasilkan nilai L1 dan R1 pada proses
+putaran pertama, maka gunakan nilai L0 dan R0
+sehingga persamaan yang digunakan adalah : "
+Sehingga nilai L1 adalah :
+L1 = R0
+L1 = 00000000000000000100000011010101
+Sementara untuk menghasilkan nilai R1, maka
+perlu diproses dulu fungsi f di mana nilai R0 akan
+dipermutasikan dengan Tabel Fungsi Ekspansi (E).
+CONTOH
+PENERAPAN PROSES ENKRIPSI :
+PLAINTEKS : STSUBANG
+KEY : THEBESTT
+LANGKAH 6 :
+(lanjutan)
+"Tabel fungsi E tersebut akan mengekspansi (mem-
+perbesar) R0 yang semula 32 bit menjadi 48 bit.
+Sehingga akan didapatkan nilai E(R0) sb
+... [total 5959 chars]
+--- P4.pdf ---
+PRAKTIK: Aplikasi “Text Viewer Sederhana”
+Tujuan Pembelajaran
+Pada pertemuan ini tujuan pembuatan software dan tujuan mahasiswa mampu:
+• Membuat MenuStrip
+• Menggunakan ContextMenu
+• Mengakses file dengan OpenFileDialog
+• Menampilkan pesan dengan MessageBox
+Studi Kasus
+Mahasiswa dapat Membuat software dengan beragam fitur yang menyerupai software pada
+umumnya sebagai berikut:
+• Membuka file .txt
+• Menampilkan isi file di TextBox
+• Klik kanan untuk menu cepat
+• Menampilkan pesan konfirmasi
+Desain Form
+1 | Pa ge
+Tambahkan komponen (Toolbox) berikut:
+• MenuStrip
+• TextBox → Multiline = True
+• ContextMenuStrip
+Struktur Menu
+Terdapat 2 Menu dan beberapa sub menu yang dapat digunakan pada software ini, berikut
+menunya :
+MenuStrip:
+File =
+|-- Open
+|-- Exit
+Help =
+|--About
+Context Menu (Klik Kanan di TextBox):
+Open File
+Clear Text
+2 | Pa ge
+Ubah name pada properties
+MenuStrip:
+• File → Open → name: openToolStripMenuItem
+• File → Exit → name: exitToolStripMenuItem
+• Help → About → name: aboutToolStripMenuItem
+ContextMenuStrip:
+• Open File → openContextMenu
+• Clear Text → clearContextMenu
+Hubungkan ContextMenu ke TextBox:
+textBox1 → Property → ContextMenuStrip → pilih contextMenuStrip1
+3 | Pa ge
+KODING (C#)
+1. Open File (MenuStrip & ContextMenu)
+private void openToolStripMenuItem_Click(object sender, EventArgs e)
+{
+OpenFileDialog openFile = new OpenFileDialog();
+openFile.Filter = "Text Files (*.txt)|*.txt|All Files (*.*)|*.*";
+if (openFile.ShowDialog() == DialogResult.OK)
+{
+textBox1.Text = File.ReadAllText(openFile.FileName);
+MessageBox.Show("File berhasil dibuka!", "Info",
+MessageBoxButtons.OK, MessageBoxIcon.Information);
+}
+}
+Gunakan juga untuk ContextMenu:
+private void openContextMenu_Click(object sender, EventArgs e)
+{
+openToolStripMenuItem_Click(sender, e);
+}
+2. Exit Program
+private void exitToolStripMenuItem_Click(object sender, EventArgs e)
+{
+DialogResult result = MessageBox.Show(
+"Yakin ingin keluar?",
+"Konfirmasi",
+MessageBoxButtons.YesNo,
+4 | Pa ge
+MessageBoxIcon.Question
+);
+if (result == DialogResult.Yes)
+{
+Application.Exit();
+}
+}
+3. About
+private void aboutToolStripMenuItem_Click(object sender, EventArgs e)
+{
+MessageBox.Show("Aplikasi Text Viewer\nDibuat oleh Mahasiswa Texmaco
+",
+"About",
+MessageBoxButtons.OK,
+MessageBoxIcon.Information);
+}
+4. Clear Text (Context Menu)
+private void clearContextMenu_Click(object sender, EventArgs e)
+{
+textBox1.Clear();
+}
+HASIL AKHIR
+Mahasiswa akan punya aplikasi:
+• Bisa buka file txt
+5 | Pa ge
+• Bisa klik kanan untuk shor
+... [total 2762 chars]
+--- P8 - Jembatan Aplikasi-Database Visual_20260523_100956_0000.pdf ---
+Pemrograman Visual
+DATABASE
+CONNECTIVITY DALAM
+PEMROGRAMAN VISUAL
+Membangun Jembatan Antara
+Aplikasi Desktop dan Database
+KONSEP JEMBATAN APLIKASI DAN
+DATABASE
+Jembatan / Jalan Penghubung
+Analogi
+adalah:
+Aplikasi Desktop
+koneksi database + driver .NET
+adalah:
+Contohnya:
+pengguna / pengelola
+System.Data.SqlClient
+MySql.Data
+Database
+System.Data.SQLite
+adalah:
+rumah penyimpanan data
+Di dalam rumah itu ada:
+lemari
+rak
+arsip
+dokumen
+yang diibaratkan sebagai:
+tabel
+kolom
+row/data
+STRUKTUR
+CONNECTION
+STRING
+Data Initial Catalog User ID & Integrated
+Source Password Security
+Lokasi server atau path Nama database Kredensial autentikasi Opsi autentikasi
+file database yang dituju. yang akan diakses untuk akses database. Windows untuk
+aplikasi. keamanan.
+SQLITE
+Aplikasi desktop sederhana
+Cocok jika:
+Cocok untuk:
+Aplikasi berjalan di 1
+POS sederhana
+komputer
+Aplikasi kasir
+Tidak perlu server
+Inventaris
+database
+Absensi
+Mudah dipindahkan
+Aplikasi tugas kuliah
+Instalasi simpel
+Kelebihan
+Database hanya
+Bisa digunakan dengan:
+berupa 1 file (.db)
+C#
+Sangat ringan
+WinForms
+Tidak perlu install
+WPF
+MySQL/XAMPP
+Library:
+Cepat untuk aplikasi
+System.Data.SQLite
+desktop
+atau Microsoft.Data.Sqlite
+Mudah backup
+SQLITE
+SQLite adalah database ringan yang bekerja tanpa server.
+Berbeda dengan MySQL atau SQL Server, SQLite hanya menggunakan 1 file database saja
+COntoh : database_toko.db
+Konsep SQLite
+MySQL / SQL Server SQLite
+→ → →
+Aplikasi Server Database Data Aplikasi File Database (.db)
+SQLite langsung dibaca oleh aplikasi desktop
+CARA MENGGUNAKAN SQLITE DI
+VISUAL STUDIO
+SQLite adalah database ringan yang bekerja tanpa server.
+Berbeda dengan MySQL atau SQL Server, SQLite hanya menggunakan 1 file database saja
+COntoh : database_toko.db
+Konsep SQLite
+MySQL / SQL Server SQLite
+→ → →
+Aplikasi Server Database Data Aplikasi File Database (.db)
+SQLite langsung dibaca oleh aplikasi desktop
+MENGGUNAKAN SQLITE DI VISUAL
+STUDIO
+Langkah 1 — Install Package
+Melalui:
+→
+Tools NuGet Package Manager
+Install:
+System.Data.SQLite
+atau
+Microsoft.Data.Sqlite
+STRUKTUR KONEKSI SQLITE
+Contoh Membuat Database
+Artinya:
+gunakan file toko.db
+Jika file belum ada:
+SQLite bisa membuat
+otomatis.
+PENJELASAN TIPE DATA SQLITE
+Struktur Project yang Disarankan
+SQLite Fungsi
+INTEGER angka
+TEXT teks
+REAL desimal
+BLOB file/gambar
+NULL kosong
+Primary Key SQLite
+Artinya:
+id otomatis bertambah
+seperti auto increment di MySQL
+MYSQL / MARIADB
+Multi-user
+Cocok jika:
+Banyak komputer mengakses Kekurangan
+database yang sama Harus ins
+... [total 5549 chars]
+--- Kisi-Kisi UAS Pemrograman Visual.pdf ---
+RANGKUMAN MATERI & KISI-KISI UAS
+Mata Kuliah: Pemrograman Visual
+Cakupan Materi: Pertemuan 9 - 12 (Siklus CRUD, Data Binding, DataGridView, & Arsitektur
+Pelaporan)
+PART 1: RANGKUMAN MATERI KUNCI (Bahan Belajar )
+1. Siklus Hidup Data & Operasi CRUD
+ Data Persistence: Karakteristik yang membuat data tetap utuh/eksis di dalam
+penyimpanan permanen (database) meskipun aplikasi atau komputer dimatikan.
+ Prinsip ACID (Transaksional):
+o Atomicity: Prinsip all-or-nothing. Seluruh rangkaian perintah SQL dalam satu
+transaksi harus sukses 100% atau gagal 100% (tidak boleh tersimpan setengah-
+setengah). Jika gagal, sistem melakukan Rollback.
+ Strategi Penghapusan Data:
+o Physical Delete: Menghapus baris data secara permanen dari piringan harddisk
+(tidak bisa dikembalikan).
+o Logical Delete (Soft Delete): Data tidak dihapus dari tabel, melainkan hanya
+diubah status kolum penandanya (misal: is_deleted = true). Digunakan demi
+kebutuhan Audit Trail dan keamanan.
+2. Arsitektur Data Binding & Komponen Data
+ Data Binding: Mekanisme otomatisasi penyelarasan data antara komponen antarmuka
+visual (UI/View) dengan sumber data di memori (Model).
+ Arsitektur 3-Lapisan Data Binding:
+1. Model (Data Source): Berupa DataTable di RAM sebagai replika data.
+2. Mediator (BindingSource): Jembatan pengatur posisi aktif (Currency Manager)
+dan penyalur event.
+3. View (UI Control): Komponen visual seperti TextBox dan DataGridView.
+ DataSourceUpdateMode.OnPropertyChanged: Mode sinkronisasi instan, di mana data
+di memori (RAM) langsung diperbarui saat itu juga setiap kali ada satu ketikan karakter
+baru di TextBox.
+ Disconnected Architecture: Pola akses data di mana aplikasi memutus koneksi dari
+database setelah berhasil mengisi DataTable melalui komponen DataAdapter. Koneksi
+hanya terjalin singkat saat sinkronisasi, sehingga menghemat beban kerja memori server
+database.
+3. Arsitektur Pelaporan (Reporting) & Rendering 2D
+ Reporting: Proses pembekuan status data (state snapshot) pada waktu tertentu (point-
+in-time) untuk diubah dari data transaksional yang dinamis menjadi informasi statis
+terstruktur.
+ Pipeline Pelaporan: Data Retrieval (Query database) $\rightarrow$ Layout Mapping
+(Penyusunan template) $\rightarrow$ Rendering Engine (Pengubahan ke instruksi grafis)
+$\rightarrow$ Output Stream (Cetak/Pratinjau).
+ GDI+ (Graphics Device Interface): Jembatan API bawaan Windows untuk menggambar
+teks, garis, dan objek pada koordinat dua dimensi (X dan Y) absolut di halaman cetak.
+ Audit Trail
+... [total 9519 chars]
+--- pert 1 Konsep Dasar AI.pdf ---
+[No extractable text]
+--- P1 - PV.pdf ---
+Pengenalan
+Pemrograma
+n Visual
+Hilman Muhammad, S.Kom., M.Kom., Gr.
+Mengapa Belajar Pemrograman Visual?
+• User Experience (UX): Pengguna akhir lebih nyaman dengan elemen visual (tombol, ikon)
+dibanding perintah teks.
+• Produktivitas: Pengembangan UI lebih cepat dengan metode Drag-and-Drop.
+• Standar Industri: Mayoritas aplikasi desktop (Point of Sales, Sistem Inventori, Dashboard)
+berbasis visual.
+Pemrograman Prosedural vs
+VPeribasnduingaan dlua paradigma pemrograman
+Pemrograman Prosedural
+Pemrograman Visual Alur Program
+Pemrograman prosedural adalah
+Pemrograman visual menggunakan Dalam pemrograman visual, alur
+paradigma yang berfokus pada urutan
+elemen grafis seperti blok atau program ditentukan oleh aksi
+langkah atau prosedur untuk
+diagram untuk menyusun logika pengguna, seperti mengklik tombol
+menyelesaikan masalah. Program ditulis
+program. Pengguna biasanya atau mengetik, menjadikannya lebih
+dalam bentuk kode teks menggunakan
+menyusun blok dengan metode interaktif dan responsif.
+fungsi atau prosedur.
+drag-and-drop.
+Contoh bahasa yang menggunakan
+Contohnya adalah Scratch, MIT App
+pendekatan ini adalah C, Pascal, dan
+Inventor, dan Blockly.
+3
+Python (dapat digunakan secara
+prosedural).
+Pemrograman Prosedural Pemrograman Visual
+Kelebihan: Kelebihan:
+• Lebih fleksibel dan kuat untuk proyek • Mudah dipelajari
+besar • Cocok untuk pendidikan
+• Banyak digunakan di industri • Membantu memahami konsep dasar algoritma
+• Performa lebih optimal
+Kekurangan:
+Kekurangan:
+• Kurang fleksibel untuk sistem yang kompleks
+• Kurang ramah bagi pemula • Tidak selalu cocok untuk proyek skala besar
+• Rentan terhadap kesalahan sintaks
+Apa itu
+Pemrograman
+Berbasis Event?
+Pemrograman berbasis event mengatur alur
+program melalui aksi pengguna seperti
+mengklik tombol atau mengetik (klik, ketik,
+gerak mouse). Pendekatan ini memungkinkan
+program untuk menjadi lebih interaktif dan
+responsif terhadap kebutuhan pengguna.
+Apa itu Event
+Sinyal yang dikirim ke program saat terjadi sesuatu.
+Contoh Event Populer: Definisi: Sebuah fungsi atau blok kode yang akan dieksekusi
+• OnClick: Pengguna mengklik tombol. hanya jika event tertentu terjadi.
+• OnHover: Kursor mouse berada di atas elemen.
+• OnKeyPress: Pengguna menekan tombol keyboard.
+• OnLoad: Saat jendela aplikasi pertama kali dibuka.
+Komponen Utama GUI
+Memahami elemen-elemen dalam aplikasi
+Form Properties Methods
+Form adalah jendela utama Properties menggambarkan Methods adalah fungsi atau aksi
+yang dapat dilakukan oleh elemen
+karakteristik
+... [total 4410 chars]
+--- Script Pertemuan 11.pdf ---
+Untuk memahami materi Document Generation, Pipeline Pemrosesan Data, Layout Mapping,
+Rendering Engine, Koordinat 2D GDI+, dan Audit Trail, membuat aplikasi Windows Forms C#
+yang sederhana.
+Konsep Aplikasi
+Aplikasi "Generator Laporan Penjualan Harian".
+Alur kerjanya:
+Langkah 1 - Membuat Project
+Buka Visual Studio:
+1. Create New Project
+2. Pilih Windows Forms App (.NET Framework) atau Windows Forms App (.NET)
+3. Nama project:
+DocumentGenerationDemo
+Klik Create.
+Langkah 2 - Desain Form
+Tambahkan Toolbox berikut
+Toolbox Name Text
+Label label1 Nama Pelanggan
+TextBox txtNama
+Label label2 Nama Barang
+TextBox txtBarang
+Label label3 Jumlah
+TextBox txtJumlah
+Label label4 Harga
+TextBox txtHarga
+Button btnGenerate Generate Laporan
+Button btnClear Clear
+RichTextBox rtbAudit Audit Trail
+PrintDocument printDocument1
+PrintPreviewDialog printPreviewDialog1
+Tata letaknya kira-kira seperti berikut:
+Langkah 3 - Variabel Global
+Di Form1.cs, tambahkan variabel berikut:
+string nama = "";
+string barang = "";
+string jumlah = "";
+string harga = "";
+string total = "";
+Langkah 4 - Event Tombol Generate
+Klik ganda tombol Generate Laporan dan isi:
+private void btnGenerate_Click(object sender, EventArgs e)
+{
+nama = txtNama.Text;
+barang = txtBarang.Text;
+jumlah = txtJumlah.Text;
+harga = txtHarga.Text;
+int jml = Convert.ToInt32(jumlah);
+int hrg = Convert.ToInt32(harga);
+total = (jml * hrg).ToString();
+rtbAudit.AppendText(
+DateTime.Now.ToString("dd/MM/yyyy HH:mm:ss")
++ " - Laporan berhasil dibuat\n");
+printPreviewDialog1.Document = printDocument1;
+printPreviewDialog1.ShowDialog();
+}
+Langkah 5 - Rendering Engine (GDI+)
+Klik printDocument1, lalu buat event PrintPage dan isi:
+private void printDocument1_PrintPage(
+object sender,
+System.Drawing.Printing.PrintPageEventArgs e)
+{
+Font judul = new Font("Arial", 18, FontStyle.Bold);
+Font isi = new Font("Arial", 12);
+e.Graphics.DrawString(
+"LAPORAN PENJUALAN",
+judul,
+Brushes.Black,
+250,
+50);
+e.Graphics.DrawString(
+"Nama Pelanggan : " + nama,
+isi,
+Brushes.Black,
+80,
+120);
+e.Graphics.DrawString(
+"Nama Barang : " + barang,
+isi,
+Brushes.Black,
+80,
+150);
+e.Graphics.DrawString(
+"Jumlah : " + jumlah,
+isi,
+Brushes.Black,
+80,
+180);
+e.Graphics.DrawString(
+"Harga : Rp " + harga,
+isi,
+Brushes.Black,
+80,
+210);
+e.Graphics.DrawString(
+"Total : Rp " + total,
+isi,
+Brushes.Black,
+80,
+240);
+e.Graphics.DrawString(
+"Generated : " + DateTime.Now.ToString(),
+isi,
+Brushes.Gray,
+80,
+300);
+}
+Langkah 6 - Tombol Clear
+private void btnClear_Click(object sender, EventArgs e)
+{
+t
+... [total 6817 chars]
